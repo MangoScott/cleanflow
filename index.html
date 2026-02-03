@@ -1,128 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CleanFlow - The Business App for Airbnb Cleaners</title>
-    <meta name="description" content="Manage multiple clients, optimize routes, track income, and grow your cleaning business. Built for cleaners, not hosts.">
+    <meta name="description"
+        content="Manage multiple clients, optimize routes, track income, and grow your cleaning business. Built for cleaners, not hosts.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-    <!-- Navigation -->
-    <nav class="nav">
-        <div class="nav-container">
-            <a href="#" class="logo">
-                <span class="logo-icon">✨</span>
-                CleanFlow
-            </a>
-            <div class="nav-links">
-                <a href="#features">Features</a>
-                <a href="#waitlist" class="btn btn-primary">Join Waitlist</a>
-            </div>
-        </div>
-    </nav>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">CLEANFLOW</a>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#waitlist" class="btn btn-primary">Join Waitlist</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-bg"></div>
+        <ul class="mobile-menu-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#waitlist">Join Waitlist</a></li>
+        </ul>
+    </div>
 
     <!-- Hero Section -->
     <section class="hero">
-        <div class="hero-bg">
-            <div class="gradient-orb orb-1"></div>
-            <div class="gradient-orb orb-2"></div>
-            <div class="gradient-orb orb-3"></div>
-        </div>
-        <div class="container hero-content">
-            <div class="badge">🚀 Coming Soon</div>
-            <h1>Finally, an app built <span class="highlight">for cleaners</span></h1>
-            <p class="hero-subtitle">
-                Manage multiple Airbnb hosts, optimize your routes, track your income, and grow your cleaning business — all in one simple app.
+        <div class="container">
+            <h1>Finally, an app built for <span class="highlight">cleaners</span>.</h1>
+            <p>
+                Manage multiple Airbnb hosts, optimize your routes, track your income, and grow your cleaning business —
+                all in one simple app.
             </p>
-            <div class="hero-cta">
-                <a href="#waitlist" class="btn btn-primary btn-lg">
-                    Join the Waitlist
-                    <span class="btn-arrow">→</span>
-                </a>
-                <p class="cta-note">Free to join. Be first to get access.</p>
-            </div>
-            <div class="social-proof">
-                <div class="avatars">
-                    <div class="avatar">👩🏽</div>
-                    <div class="avatar">👨🏻</div>
-                    <div class="avatar">👩🏿</div>
-                    <div class="avatar">👨🏽</div>
-                </div>
-                <p><strong>200+</strong> cleaners on the waitlist</p>
+            <div class="hero-actions">
+                <a href="#waitlist" class="btn btn-primary">Join the Waitlist</a>
             </div>
         </div>
     </section>
 
     <!-- Problem Section -->
-    <section class="problem">
+    <section class="problems">
         <div class="container">
             <h2>Sound familiar?</h2>
-            <div class="problem-grid">
-                <div class="problem-card">
-                    <div class="problem-icon">📱</div>
-                    <h3>Juggling 5+ host calendars</h3>
-                    <p>Checking multiple apps and texts to figure out your schedule. Missing turnovers because something got lost.</p>
+            <div class="grid-2">
+                <div class="problem-item">
+                    <h3>📱 Juggling 5+ host calendars</h3>
+                    <p>Checking multiple apps and texts to figure out your schedule. Missing turnovers because something
+                        got lost.</p>
                 </div>
-                <div class="problem-card">
-                    <div class="problem-icon">🚗</div>
-                    <h3>Wasting time on bad routes</h3>
+                <div class="problem-item">
+                    <h3>🚗 Wasting time on bad routes</h3>
                     <p>Driving back and forth across town when you could be cleaning more properties.</p>
                 </div>
-                <div class="problem-card">
-                    <div class="problem-icon">💰</div>
-                    <h3>No idea what you're actually making</h3>
+                <div class="problem-item">
+                    <h3>💰 No idea what you're making</h3>
                     <p>Tracking income in your head or a messy spreadsheet. Forgetting to log expenses.</p>
                 </div>
-                <div class="problem-card">
-                    <div class="problem-icon">😤</div>
-                    <h3>Chasing hosts for payment</h3>
+                <div class="problem-item">
+                    <h3>😤 Chasing hosts for payment</h3>
                     <p>Sending awkward texts asking for payment. Waiting weeks to get paid.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Solution Section -->
+    <!-- Features Section -->
     <section id="features" class="features">
         <div class="container">
-            <div class="section-header">
-                <h2>One app to run your cleaning business</h2>
-                <p>CleanFlow brings everything together so you can focus on what you do best.</p>
-            </div>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">📅</div>
-                    <h3>All calendars in one place</h3>
-                    <p>Sync Airbnb, VRBO, and direct bookings. See your entire week at a glance.</p>
+            <h2>One app to run your cleaning business.</h2>
+            <div class="features-list">
+                <div class="feature-item">
+                    <span class="feature-icon">📅</span>
+                    <div>
+                        <h3>All calendars in one place</h3>
+                        <p>Sync Airbnb, VRBO, and direct bookings. See your entire week at a glance.</p>
+                    </div>
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🗺️</div>
-                    <h3>Smart route planning</h3>
-                    <p>Automatically optimize your daily route. Save time and gas money.</p>
+                <div class="feature-item">
+                    <span class="feature-icon">🗺️</span>
+                    <div>
+                        <h3>Smart route planning</h3>
+                        <p>Automatically optimize your daily route. Save time and gas money.</p>
+                    </div>
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📸</div>
-                    <h3>Photo checklists</h3>
-                    <p>Document every clean with photos. Protect yourself and impress hosts.</p>
+                <div class="feature-item">
+                    <span class="feature-icon">📸</span>
+                    <div>
+                        <h3>Photo checklists</h3>
+                        <p>Document every clean with photos. Protect yourself and impress hosts.</p>
+                    </div>
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon">💵</div>
-                    <h3>Income tracking</h3>
-                    <p>See exactly what you're earning. Track expenses automatically.</p>
+                <div class="feature-item">
+                    <span class="feature-icon">💵</span>
+                    <div>
+                        <h3>Income tracking</h3>
+                        <p>See exactly what you're earning. Track expenses automatically.</p>
+                    </div>
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📨</div>
-                    <h3>Automatic invoicing</h3>
-                    <p>Send professional invoices. Get paid faster with online payments.</p>
+                <div class="feature-item">
+                    <span class="feature-icon">📨</span>
+                    <div>
+                        <h3>Automatic invoicing</h3>
+                        <p>Send professional invoices. Get paid faster with online payments.</p>
+                    </div>
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📈</div>
-                    <h3>Find new clients</h3>
-                    <p>Get discovered by hosts in your area who need reliable cleaners.</p>
+                <div class="feature-item">
+                    <span class="feature-icon">📈</span>
+                    <div>
+                        <h3>Find new clients</h3>
+                        <p>Get discovered by hosts in your area who need reliable cleaners.</p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -132,17 +133,17 @@
     <section class="stats">
         <div class="container">
             <div class="stats-grid">
-                <div class="stat">
-                    <div class="stat-number">7M+</div>
-                    <div class="stat-label">Airbnb listings in the US</div>
+                <div class="stat-item">
+                    <span class="stat-number">7M+</span>
+                    <span class="stat-label">Airbnb listings in the US</span>
                 </div>
-                <div class="stat">
-                    <div class="stat-number">$5B+</div>
-                    <div class="stat-label">Annual STR cleaning market</div>
+                <div class="stat-item">
+                    <span class="stat-number">$5B+</span>
+                    <span class="stat-label">Annual STR cleaning market</span>
                 </div>
-                <div class="stat">
-                    <div class="stat-number">0</div>
-                    <div class="stat-label">Apps built FOR cleaners</div>
+                <div class="stat-item">
+                    <span class="stat-number">0</span>
+                    <span class="stat-label">Apps built for cleaners</span>
                 </div>
             </div>
         </div>
@@ -151,33 +152,24 @@
     <!-- Waitlist Section -->
     <section id="waitlist" class="waitlist">
         <div class="container">
-            <div class="waitlist-card">
-                <h2>Join the waitlist</h2>
-                <p>Be the first to know when CleanFlow launches. Early members get free access.</p>
-                <form class="waitlist-form" id="waitlist-form">
-                    <input type="email" placeholder="Enter your email" required>
-                    <button type="submit" class="btn btn-primary">
-                        Get Early Access
-                    </button>
-                </form>
-                <p class="form-note">We'll never spam you. Unsubscribe anytime.</p>
-            </div>
+            <h2>Join the waitlist.</h2>
+            <p>Be the first to know when CleanFlow launches. Early members get free access.</p>
+            <form class="waitlist-form" id="waitlist-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Get Early Access</button>
+            </form>
+            <p class="form-note">We'll never spam you. Unsubscribe anytime.</p>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="footer">
+    <footer>
         <div class="container">
-            <div class="footer-content">
-                <a href="#" class="logo">
-                    <span class="logo-icon">✨</span>
-                    CleanFlow
-                </a>
-                <p>Built with ❤️ for the people who make vacation rentals possible.</p>
-            </div>
+            <p>© 2025 CleanFlow. Built with ❤️ for the people who make vacation rentals possible.</p>
         </div>
     </footer>
 
     <script src="script.js"></script>
 </body>
+
 </html>
