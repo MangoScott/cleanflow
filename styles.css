@@ -117,9 +117,8 @@ a {
     right: 0;
     z-index: 100;
     padding: var(--spacing-4) 0;
-    background: transparent;
-    backdrop-filter: none;
-    border-bottom: none;
+    background: #ffffff;
+    border-bottom: 1px solid var(--color-gray-200);
 }
 
 .nav-container {
