@@ -1,21 +1,21 @@
 // CleanFlow Landing Page JavaScript
 
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
     // Waitlist form handling
     const form = document.getElementById('waitlist-form');
-    
+
     if (form) {
-        form.addEventListener('submit', function(e) {
+        form.addEventListener('submit', function (e) {
             e.preventDefault();
-            
+
             const email = form.querySelector('input[type="email"]').value;
             const button = form.querySelector('button');
             const originalText = button.innerHTML;
-            
+
             // Show loading state
             button.innerHTML = 'Joining...';
             button.disabled = true;
-            
+
             // Simulate API call (replace with actual endpoint later)
             setTimeout(() => {
                 // Success state
@@ -23,12 +23,12 @@ document.addEventListener('DOMContentLoaded', function() {
                 button.style.background = 'linear-gradient(135deg, #10b981 0%, #059669 100%)';
                 form.querySelector('input').value = '';
                 form.querySelector('input').placeholder = 'Thanks for joining!';
-                
+
                 // Store in localStorage for now (replace with actual backend)
                 const waitlist = JSON.parse(localStorage.getItem('cleanflow-waitlist') || '[]');
                 waitlist.push({ email, timestamp: new Date().toISOString() });
                 localStorage.setItem('cleanflow-waitlist', JSON.stringify(waitlist));
-                
+
                 // Reset after 3 seconds
                 setTimeout(() => {
                     button.innerHTML = originalText;
@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Smooth scroll for anchor links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
+        anchor.addEventListener('click', function (e) {
             e.preventDefault();
             const target = document.querySelector(this.getAttribute('href'));
             if (target) {
@@ -54,21 +54,7 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
-    // Navbar background on scroll
-    const nav = document.querySelector('.nav');
-    let lastScroll = 0;
-
-    window.addEventListener('scroll', () => {
-        const currentScroll = window.pageYOffset;
-        
-        if (currentScroll > 50) {
-            nav.style.background = 'rgba(3, 7, 18, 0.95)';
-        } else {
-            nav.style.background = 'rgba(3, 7, 18, 0.8)';
-        }
-        
-        lastScroll = currentScroll;
-    });
+    // Navbar stays consistent - no scroll effect
 
     // Intersection Observer for animations
     const observerOptions = {
@@ -95,7 +81,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const waitlist = JSON.parse(localStorage.getItem('cleanflow-waitlist') || '[]');
         const baseCount = 200; // Starting count
         const totalCount = baseCount + waitlist.length;
-        
+
         const countElement = document.querySelector('.social-proof strong');
         if (countElement) {
             countElement.textContent = totalCount + '+';

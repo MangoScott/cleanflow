@@ -117,9 +117,9 @@ a {
     right: 0;
     z-index: 100;
     padding: var(--spacing-4) 0;
-    background: rgba(249, 250, 251, 0.9);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    background: transparent;
+    backdrop-filter: none;
+    border-bottom: none;
 }
 
 .nav-container {
